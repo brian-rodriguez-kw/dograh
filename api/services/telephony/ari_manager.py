@@ -252,7 +252,7 @@ class ARIConnection:
             f"{ws_scheme}://{parsed.netloc}/ari/events"
             f"?api_key={self.app_name}:{self.app_password}"
             f"&app={self.stasis_app_name}"
-            f"&subscribeAll=true"
+            f"&subscribeAll=false"
         )
 
     @property
