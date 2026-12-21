@@ -140,7 +140,7 @@ services:
   api:
     # image: ${REGISTRY:-dograhai}/dograh-api:${DOGRAH_VERSION:-latest}
     build:
-      context: .
+      context: ../..
       dockerfile: api/Dockerfile
     image: dograh-api-custom:latest
     restart: unless-stopped
